@@ -1,0 +1,80 @@
+# Environment variables
+.env
+.env.local
+.env.development
+.env.production
+.env.*
+!.env.example
+!**/.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyx.in
+*.pxi
+
+# Databases
+*.db
+*.sqlite
+*.sqlite3
+*-journal
+*-wal
+*-shm
+
+# Runtime generated folders
+backend/outputs/
+backend/outputs*/
+backend/recovery_outputs/
+backend/recovery_outputs*/
+backend/vertex_outputs/
+backend/vertex_outputs*/
+backend/e2e_outputs/
+backend/e2e_ocr_outputs/
+backend/e2e_isolation_outputs/
+/backend/test.dxf
+/backend/test.svg
+
+# Upload folders
+backend/uploads/
+backend/recovery_uploads/
+backend/recovery_uploads*/
+backend/vertex_uploads/
+backend/vertex_uploads*/
+backend/e2e_uploads/
+backend/e2e_ocr_uploads/
+backend/e2e_isolation_uploads/
+
+# Pytest temp
+backend/pytest_temp/
+backend/outputs/pytest_tmp/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend build output
+frontend/dist/
+
+# Node
+node_modules/
+.next/
+
+# Local input and generated preview
+/Input Data/
+/output_0.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API keys
+secrets.json
+config/secrets.*

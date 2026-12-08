@@ -1,25 +1,76 @@
-# Environment variables
+# Environment variables & secrets
 .env
-.env.local
-.env.development
-.env.production
 .env.*
 !.env.example
 !**/.env.example
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.json
+*.secrets.*
+config/secrets.*
 
 # Virtual environments
+.Python
 .venv/
 venv/
 env/
+ENV/
+env.bak/
+venv.bak/
 backend/.venv/
 
-# Python cache
+# Python cache & packaging (GitHub Python.gitignore)
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-*.pyx.in
-*.pxi
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+local_settings.py
+
+# Python testing, coverage & linters
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+htmlcov/
+pytestdebug.log
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+cython_debug/
+backend/pytest_temp*/
+backend/outputs/pytest_tmp/
 
 # Databases
 *.db
@@ -29,52 +80,68 @@ __pycache__/
 *-wal
 *-shm
 
-# Runtime generated folders
-backend/outputs/
+# ML model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Runtime generated folders & uploads
 backend/outputs*/
-backend/recovery_outputs/
-backend/recovery_outputs*/
-backend/vertex_outputs/
-backend/vertex_outputs*/
-backend/e2e_outputs/
-backend/e2e_ocr_outputs/
-backend/e2e_isolation_outputs/
+backend/*_outputs*/
+backend/uploads*/
+backend/*_uploads*/
 /backend/test.dxf
 /backend/test.svg
 
-# Upload folders
-backend/uploads/
-backend/recovery_uploads/
-backend/recovery_uploads*/
-backend/vertex_uploads/
-backend/vertex_uploads*/
-backend/e2e_uploads/
-backend/e2e_ocr_uploads/
-backend/e2e_isolation_uploads/
-
-# Pytest temp
-backend/pytest_temp/
-backend/outputs/pytest_tmp/
-.pytest_cache/
-.coverage
-.coverage.*
-htmlcov/
-
-# Frontend build output
-frontend/dist/
-
-# Node
+# Node / TypeScript / Vite (GitHub Node.gitignore)
 node_modules/
 .next/
+frontend/dist/
+dist-ssr/
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.npm
+.node_repl_history
+*.tgz
+.yarn-integrity
+.eslintcache
+*.tsbuildinfo
+.vite/
 
 # Local input and generated preview
 /Input Data/
 /output_0.png
+tmp/
+temp/
+
+# IDEs & Editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.user
+*.swp
+*.swo
+*~
 
 # OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+ehthumbs.db
+ehthumbs_vista.db
 Thumbs.db
-
-# API keys
-secrets.json
-config/secrets.*
+Desktop.ini

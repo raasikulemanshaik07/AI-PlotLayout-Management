@@ -1,6 +1,18 @@
+import sys
+from pathlib import Path
 import requests
 
-filepath = r"c:\Users\Raasik\OneDrive\Documents\AI Plot Layout v2\backend\uploads\Surveyor_Plot_Layout_ec90d43f-1019-4f8f-bf8d-d881478c94a8.png"
+if len(sys.argv) > 1:
+    filepath = Path(sys.argv[1])
+else:
+    upload_dir = Path(__file__).parent / "uploads"
+    images = sorted(
+        p for p in upload_dir.glob("*")
+        if p.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp"}
+    ) if upload_dir.exists() else []
+    if not images:
+        raise SystemExit("Pass an image path or place a sample image in backend/uploads/.")
+    filepath = images[0]
 
 # Upload
 res = requests.get("http://localhost:8000/api/project")

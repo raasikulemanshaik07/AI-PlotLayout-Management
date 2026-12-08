@@ -1,4 +1,4 @@
-# AI Plot Layout v2 🗺️
+# AI Plot Layout v2 
 **Automated Survey Plot Extraction, Calibration, and Export from Scanned Layout Plans**
 
 AI Plot Layout v2 is a full-stack web system that processes scanned surveyor layout images to automatically detect, extract, and digitise individual plot boundaries. It runs a multi-stage AI pipeline covering preprocessing, OCR, computer vision detection, vision LLM analysis, geometry extraction, fusion, and validation — all accessible through an interactive browser-based studio.
@@ -7,7 +7,7 @@ Upload a survey scan. Detect plot boundaries. Review, edit, calibrate, and expor
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Surveyor layout plans are typically produced as physical drawings or low-resolution scans. Extracting structured plot data from these images manually is time-consuming and error-prone. AI Plot Layout v2 automates this process by running a detection pipeline that identifies individual plots, extracts their boundaries, associates OCR-detected labels, and produces calibrated, exportable results.
 
@@ -23,26 +23,26 @@ The system has been validated on approximately 30 survey images with around 85% 
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---------|-------------|
-| 🔍 Multi-stage Detection Pipeline | Combines OpenCV, PaddleOCR, and OpenRouter vision LLM for robust plot detection. |
-| 🧠 Vision LLM Analysis | Uses an OpenRouter-hosted vision model to assist with complex layout interpretation. |
-| 🖼️ Image Preprocessing | CLAHE contrast enhancement and Hough-based deskew for improved detection accuracy. |
-| 📐 Geometry Extraction | Traces plot boundaries as vector polygons with vertex-level editing support. |
-| 🔗 Detection Fusion | Merges results from multiple detectors using IoU-based fusion (threshold ≥ 0.74). |
-| ♻️ Missed Plot Recovery | Secondary recovery pass to catch plots missed in the primary pipeline run. |
-| 📏 Scale Calibration | Set a real-world reference distance to calibrate all extracted dimensions. |
-| ✏️ Interactive Geometry Editor | Edit plot vertices, confirm or reject detections, and revise geometry in-browser. |
-| 📊 Validation and Confidence Scoring | Each detected plot carries a confidence score and validation status. |
-| 📤 Multi-format Export | Export results as PNG, PDF, DXF, or SVG. |
-| 🗂️ Project Management | Organise multiple survey images as separate projects with full history. |
-| 🧪 Test Suite | Pytest suite with ~85% coverage across pipeline and service layers. |
+|  Multi-stage Detection Pipeline | Combines OpenCV, PaddleOCR, and OpenRouter vision LLM for robust plot detection. |
+|  Vision LLM Analysis | Uses an OpenRouter-hosted vision model to assist with complex layout interpretation. |
+|  Image Preprocessing | CLAHE contrast enhancement and Hough-based deskew for improved detection accuracy. |
+|  Geometry Extraction | Traces plot boundaries as vector polygons with vertex-level editing support. |
+|  Detection Fusion | Merges results from multiple detectors using IoU-based fusion (threshold ≥ 0.74). |
+|  Missed Plot Recovery | Secondary recovery pass to catch plots missed in the primary pipeline run. |
+|  Scale Calibration | Set a real-world reference distance to calibrate all extracted dimensions. |
+|  Interactive Geometry Editor | Edit plot vertices, confirm or reject detections, and revise geometry in-browser. |
+|  Validation and Confidence Scoring | Each detected plot carries a confidence score and validation status. |
+|  Multi-format Export | Export results as PNG, PDF, DXF, or SVG. |
+|  Project Management | Organise multiple survey images as separate projects with full history. |
+|  Test Suite | Pytest suite with ~85% coverage across pipeline and service layers. |
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 AI Plot Layout v2 follows a decoupled backend/frontend architecture. The FastAPI backend exposes a REST API consumed by the React frontend. All analysis runs asynchronously and results are persisted in SQLite.
 
@@ -157,7 +157,7 @@ Detection      Text Extraction
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 AI Plot Layout v2/
@@ -300,7 +300,7 @@ AI Plot Layout v2/
 
 ---
 
-## ⚙️ Prerequisites
+##  Prerequisites
 
 - Python 3.12
 - Node.js 18 or higher
@@ -309,7 +309,7 @@ AI Plot Layout v2/
 
 ---
 
-## 🚀 Setup and Installation
+##  Setup and Installation
 
 ### 1. Clone the repository
 
@@ -345,7 +345,7 @@ npm install
 
 ---
 
-## 🔧 Environment Configuration
+##  Environment Configuration
 
 ```bash
 cd backend
@@ -379,7 +379,7 @@ Get your OpenRouter API key at https://openrouter.ai
 
 ---
 
-## 🔌 Optional Components
+##  Optional Components
 
 The core pipeline runs with OpenCV only. The following modules extend detection capability.
 
@@ -410,7 +410,7 @@ If neither is enabled, the pipeline runs with OpenCV and vision LLM only.
 
 ---
 
-## ▶️ Running the Application
+##  Running the Application
 
 ### Option 1 — Windows one-click launcher
 
@@ -434,7 +434,7 @@ npm run dev
 
 ---
 
-## 🌐 Accessing the App
+##  Accessing the App
 
 | Service | URL |
 |---------|-----|
@@ -445,7 +445,7 @@ npm run dev
 
 ---
 
-## 📡 API Reference
+##  API Reference
 
 All routes are prefixed with `/api`.
 
@@ -471,7 +471,7 @@ Full interactive documentation is available at http://localhost:8000/docs when t
 
 ---
 
-## 🧪 Running Tests
+##  Running Tests
 
 ```bash
 cd backend
@@ -494,7 +494,7 @@ Expected coverage: approximately 85% across pipeline services.
 
 ---
 
-## 📤 Export Formats
+##  Export Formats
 
 | Format | Description |
 |--------|-------------|
@@ -505,7 +505,7 @@ Expected coverage: approximately 85% across pipeline services.
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 - Detection accuracy depends on scan quality and layout complexity.
 - Very low resolution or heavily distorted scans may produce incomplete detections.
@@ -516,7 +516,7 @@ Expected coverage: approximately 85% across pipeline services.
 
 ---
 
-## 🔮 Potential Future Improvements
+##  Potential Future Improvements
 
 - Docker containerisation for consistent cross-platform deployment.
 - CI/CD pipeline with automated testing on push.
@@ -528,7 +528,7 @@ Expected coverage: approximately 85% across pipeline services.
 
 ---
 
-## 📄 License
+##  License
 
 This project was developed as a final-year B.Tech project at Kalasalingam Academy of Research and Education, Department of Computer Science and Engineering (Cybersecurity).
 
